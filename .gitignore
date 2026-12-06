@@ -1,0 +1,12 @@
+materials/
+Гасанова_план_КР_драфт.md
+.env
+__pycache__/
+*.pyc
+.coverage
+htmlcov/
+.pytest_cache/
+media/
+docs/pz_build/out/
+e2e/artifacts/
+evaluation/

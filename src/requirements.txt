@@ -1,0 +1,10 @@
+Django==5.2.20
+psycopg[binary]==3.3.9
+gunicorn==27.0.1
+Pillow==13.0.0
+numpy==2.4.6
+argon2-cffi==25.1.0
+django-axes==9.1.0
+pytest==9.2.0
+pytest-django==4.14.0
+pytest-cov==7.1.0
